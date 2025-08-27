@@ -1,0 +1,12 @@
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\bin\Debug\net6.0\Talabat.Core.deps.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\bin\Debug\net6.0\Talabat.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\bin\Debug\net6.0\Talabat.Core.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.GeneratedMSBuildEditorConfig.editorconfig
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.AssemblyInfoInputs.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.AssemblyInfo.cs
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.csproj.CoreCompileInputs.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\refint\Talabat.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\ref\Talabat.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Core\obj\Debug\net6.0\Talabat.Core.csproj.AssemblyReference.cache

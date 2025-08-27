@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{289B912C-7838-40B4-BE3E-FDDAB5683D2A}|..\\Talabat.Repository\\Talabat.Repository.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat.repository\\identity\\appidentitydbcontextseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{289B912C-7838-40B4-BE3E-FDDAB5683D2A}|..\\Talabat.Repository\\Talabat.Repository.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat.repository\\identity\\appidentitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{289B912C-7838-40B4-BE3E-FDDAB5683D2A}|..\\Talabat.Repository\\Talabat.Repository.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat.repository\\data\\config\\orderitemconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\controllers\\errorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:controllers\\errorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\extensions\\applicationservicesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:extensions\\applicationservicesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\extensions\\identityservicesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:extensions\\identityservicesextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09C2C04-2D92-407B-B43D-22D38BA91A26}|..\\Talabat.Service\\Talabat.Service.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat.service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|d:\\route\\06 api\\talabat-apis_app-master\\talabat-apis_app-master\\back-end\\talabat_apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D457E3-2073-4989-AE64-5CCAD9F0449A}|Talabat_APIs.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 59,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c93a910a-0fa6-4307-93a4-f2bd61ec7828}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:31:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:35:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:36:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:38:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:39:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:41:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:42:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:43:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:44:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:45:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:46:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:47:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:49:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:50:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:48:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:37:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:55:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:56:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:57:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:58:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:59:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:60:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:51:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:52:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:54:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:61:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{65ddf8c3-8f89-4077-a6c6-dbb8853aab13}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppIdentityDbContextSeed.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Repository\\Identity\\AppIdentityDbContextSeed.cs",
+              "RelativeDocumentMoniker": "..\\Talabat.Repository\\Identity\\AppIdentityDbContextSeed.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Repository\\Identity\\AppIdentityDbContextSeed.cs",
+              "RelativeToolTip": "..\\Talabat.Repository\\Identity\\AppIdentityDbContextSeed.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:22:33.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppIdentityDbContext.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Repository\\Identity\\AppIdentityDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Talabat.Repository\\Identity\\AppIdentityDbContext.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Repository\\Identity\\AppIdentityDbContext.cs",
+              "RelativeToolTip": "..\\Talabat.Repository\\Identity\\AppIdentityDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:22:29.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:21:16.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderItemConfigurations.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Repository\\Data\\Config\\OrderItemConfigurations.cs",
+              "RelativeDocumentMoniker": "..\\Talabat.Repository\\Data\\Config\\OrderItemConfigurations.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Repository\\Data\\Config\\OrderItemConfigurations.cs",
+              "RelativeToolTip": "..\\Talabat.Repository\\Data\\Config\\OrderItemConfigurations.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:33:08.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T15:51:23.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T16:00:30.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorsController.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Controllers\\ErrorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ErrorsController.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Controllers\\ErrorsController.cs",
+              "RelativeToolTip": "Controllers\\ErrorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:43:46.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationServicesExtension.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Extensions\\ApplicationServicesExtension.cs",
+              "RelativeDocumentMoniker": "Extensions\\ApplicationServicesExtension.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Extensions\\ApplicationServicesExtension.cs",
+              "RelativeToolTip": "Extensions\\ApplicationServicesExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:42:06.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IdentityServicesExtension.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Extensions\\IdentityServicesExtension.cs",
+              "RelativeDocumentMoniker": "Extensions\\IdentityServicesExtension.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Extensions\\IdentityServicesExtension.cs",
+              "RelativeToolTip": "Extensions\\IdentityServicesExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:42:05.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\Talabat.Service\\AuthService.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat.Service\\AuthService.cs",
+              "RelativeToolTip": "..\\Talabat.Service\\AuthService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACgAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:38:40.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\route\\06 API\\Talabat-APIs_App-master\\Talabat-APIs_App-master\\Back-End\\Talabat_APIs\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAYwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:13:14.843Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1093,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

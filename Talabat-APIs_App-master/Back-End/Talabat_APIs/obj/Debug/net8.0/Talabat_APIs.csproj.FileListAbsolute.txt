@@ -1,0 +1,170 @@
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\appsettings.Development.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\appsettings.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.staticwebassets.runtime.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.staticwebassets.endpoints.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.exe
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.deps.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.runtimeconfig.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\AutoMapper.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Azure.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Azure.Identity.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Humanizer.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Newtonsoft.Json.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Pipelines.Sockets.Unofficial.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\StackExchange.Redis.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Stripe.net.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\System.Memory.Data.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat.Repository.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat.Service.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat.Repository.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat.Service.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\bin\Debug\net8.0\Talabat.Core.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.csproj.AssemblyReference.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.GeneratedMSBuildEditorConfig.editorconfig
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.AssemblyInfoInputs.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.AssemblyInfo.cs
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.csproj.CoreCompileInputs.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.MvcApplicationPartsAssemblyInfo.cs
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.MvcApplicationPartsAssemblyInfo.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\scopedcss\bundle\Talabat_APIs.styles.css
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets.build.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets.development.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.Talabat_APIs.Microsoft.AspNetCore.StaticWebAssets.props
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.Talabat_APIs.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.build.Talabat_APIs.props
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Talabat_APIs.props
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Talabat_APIs.props
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets.pack.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_.0541299F.Up2Date
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\refint\Talabat_APIs.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.genruntimeconfig.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat_APIs\obj\Debug\net8.0\ref\Talabat_APIs.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\appsettings.Development.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\appsettings.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.staticwebassets.runtime.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.staticwebassets.endpoints.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.exe
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.deps.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.runtimeconfig.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat_APIs.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\AutoMapper.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Azure.Core.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Azure.Identity.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Humanizer.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Pipelines.Sockets.Unofficial.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\StackExchange.Redis.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Stripe.net.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\System.Memory.Data.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat.Core.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat.Repository.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat.Service.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat.Repository.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat.Service.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\bin\Debug\net8.0\Talabat.Core.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.csproj.AssemblyReference.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.AssemblyInfoInputs.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.AssemblyInfo.cs
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.csproj.CoreCompileInputs.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.MvcApplicationPartsAssemblyInfo.cs
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.MvcApplicationPartsAssemblyInfo.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\scopedcss\bundle\Talabat_APIs.styles.css
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets.build.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets.development.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.Talabat_APIs.Microsoft.AspNetCore.StaticWebAssets.props
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.Talabat_APIs.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.build.Talabat_APIs.props
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Talabat_APIs.props
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Talabat_APIs.props
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets.pack.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_.0541299F.Up2Date
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\refint\Talabat_APIs.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\Talabat_APIs.genruntimeconfig.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat_APIs\obj\Debug\net8.0\ref\Talabat_APIs.dll

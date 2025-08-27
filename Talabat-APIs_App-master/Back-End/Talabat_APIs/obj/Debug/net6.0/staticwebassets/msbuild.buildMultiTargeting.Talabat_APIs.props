@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Talabat_APIs.props" />
+</Project>

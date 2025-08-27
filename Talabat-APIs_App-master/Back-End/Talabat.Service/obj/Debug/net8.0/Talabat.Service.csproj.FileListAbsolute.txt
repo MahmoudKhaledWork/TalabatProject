@@ -1,0 +1,30 @@
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\bin\Debug\net8.0\Talabat.Service.deps.json
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\bin\Debug\net8.0\Talabat.Service.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\bin\Debug\net8.0\Talabat.Service.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\bin\Debug\net8.0\Talabat.Core.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\bin\Debug\net8.0\Talabat.Core.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.csproj.AssemblyReference.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.GeneratedMSBuildEditorConfig.editorconfig
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.AssemblyInfoInputs.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.AssemblyInfo.cs
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.csproj.CoreCompileInputs.cache
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat..89B18B2E.Up2Date
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\refint\Talabat.Service.dll
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\Talabat.Service.pdb
+F:\back_end\Back-End Basem\Ahmed Nasr\API_App\Talabat.Service\obj\Debug\net8.0\ref\Talabat.Service.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\bin\Debug\net8.0\Talabat.Service.deps.json
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\bin\Debug\net8.0\Talabat.Service.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\bin\Debug\net8.0\Talabat.Service.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\bin\Debug\net8.0\Talabat.Core.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\bin\Debug\net8.0\Talabat.Core.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.csproj.AssemblyReference.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.AssemblyInfoInputs.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.AssemblyInfo.cs
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.csproj.CoreCompileInputs.cache
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat..89B18B2E.Up2Date
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\refint\Talabat.Service.dll
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\Talabat.Service.pdb
+D:\route\06 API\Talabat-APIs_App-master\Talabat-APIs_App-master\Back-End\Talabat.Service\obj\Debug\net8.0\ref\Talabat.Service.dll
